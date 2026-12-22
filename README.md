@@ -1,12 +1,19 @@
 # Sureshake Agent Skills
 
-Use these skills to get started on [Sureshake](https://www.sureshake.com/get-started), work with company records and review financial reports. Each skill is a set of instructions your assistant can load when you need it.
+Use these skills to get started on [Sureshake](https://www.sureshake.com/get-started), connect data sources, set up KPIs and review financial reports. Each skill is a set of instructions your assistant can load when you need it.
 
 ## Choose a skill
 
 | Skill | Try asking | What you need |
 | --- | --- | --- |
 | [Account creation and onboarding](skills/sureshake-onboarding/SKILL.md) | “I received a report invitation and don’t have an account. Walk me through it.” | A browser. No API key required. |
+| [Connect an assistant](skills/sureshake-connect/SKILL.md) | “Help me connect my assistant and check its access.” | An MCP client with remote OAuth support. |
+| [Choose an integration](skills/sureshake-integrations/SKILL.md) | “Which data source can verify my numbers?” | A company workspace. |
+| [QuickBooks](skills/sureshake-quickbooks/SKILL.md) | “Connect the right QuickBooks company and check the connection.” | Permission to authorize in Intuit. |
+| [NetSuite](skills/sureshake-netsuite/SKILL.md) | “Guide me through NetSuite OAuth setup.” | Your NetSuite administrator and the Sureshake connection form. |
+| [Stripe](skills/sureshake-stripe/SKILL.md) | “Set up read-only access to verify recurring revenue.” | A restricted key entered directly in Sureshake. |
+| [PostHog](skills/sureshake-posthog/SKILL.md) | “Check that my analytics project is in the right region.” | Company admin access. MCP is optional. |
+| [Reporting KPIs](skills/sureshake-kpis/SKILL.md) | “How do I replace a KPI on Free and keep last month’s evidence?” | A company administrator to manage definitions. |
 | [Company lookup](skills/sureshake-company-lookup/SKILL.md) | “Check where this company’s billing contact came from.” | A configured Read API key or firm token with `companies:lookup`. |
 | [Financial reporting](skills/sureshake-financial-reporting/SKILL.md) | “Help me prepare my first quarterly report and check the preview.” | A company workspace and access to the source statements. |
 | [Due diligence](skills/sureshake-due-diligence/SKILL.md) | “Which disclosures support the debt figure? Cite the report and flag gaps.” | For live review, [connect Sureshake MCP](https://docs.sureshake.com/developers/mcp/) with `reports:read` and access to the report. |
@@ -33,6 +40,8 @@ To choose another skill, use the folder name from the table link. To select seve
 Ask your assistant to “Use sureshake-onboarding to help me create a personal account.” Complete sign-in and email verification yourself in the browser. If you received an invitation, start with the original link. Keep sign-in codes, invite links, API keys and session tokens out of chat.
 
 Installing a skill grants no account permissions. You control which services to connect, which changes to approve and when to publish or share.
+
+For company metrics, open **Integrations → Reporting KPIs → Add KPI**. You can start with manual values or connect a source for verification. Ask the assistant to walk you through one metric before adding more.
 
 ## Verify the files
 
