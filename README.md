@@ -36,10 +36,14 @@ Installing a skill grants no account permissions. You control which services to 
 
 ## Verify the files
 
-The [Sureshake discovery index](https://docs.sureshake.com/.well-known/agent-skills/index.json) lists released skills and SHA-256 digests. Compare the digest for a skill with the checksum of its local file.
+The [production discovery index](https://docs.sureshake.com/.well-known/agent-skills/index.json) lists the skills and SHA-256 digests deployed to the docs site. A GitHub update can appear before the docs rollout finishes. For the same version, compare the digest in the index with the checksum from your checkout.
 
 ```sh
 shasum -a 256 skills/sureshake-onboarding/SKILL.md
 ```
 
 See the [onboarding playbook](https://docs.sureshake.com/agent/quickstart/) and [API authentication guide](https://docs.sureshake.com/developers/authentication/) for more detail.
+
+## License
+
+[MIT](LICENSE)
